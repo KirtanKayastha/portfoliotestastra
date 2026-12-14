@@ -1,0 +1,177 @@
+export const profile = {
+  name: 'Kirtan Kayastha',
+  location: 'Banepa, Nepal',
+  zone: 'Asia/Kathmandu',
+  email: 'kirtankayastha@gmail.com',
+  github: 'https://github.com/KirtanKayastha',
+  linkedin: 'https://linkedin.com/in/kirtankayastha',
+  resume: '/Kirtan Kayastha CV.pdf',
+  availability: 'Available for full-time opportunities and contract work.',
+  roles: ['CSIT Student', 'Aspiring QA Engineer', 'Django Developer'],
+  lines: ["I break things so users don't have to.", 'Edge cases are my favorite cases.'],
+  about:
+    'CSIT student at NIST College, Banepa (4th year) with a strong interest in software quality assurance and testing. I learn Python, Django and SQL through self-study and personal projects, and I enjoy understanding how applications behave, finding issues, and improving quality.',
+  languages: 'English (Fluent) · Nepali (Native)',
+  academic: 'Academic exposure to .NET',
+  contact: "Let's build (and test) something great.",
+  footer: 'Designed & built by Kirtan Kayastha © 2026',
+}
+export const sections = [
+  'Home',
+  'About',
+  'Skills',
+  'Experience',
+  'Projects',
+  'Leadership',
+  'Education',
+  'Contact',
+]
+export const ui = {
+  boot: ['booting quality lab...', 'running tests...', '0 bugs found ✓'],
+  brand: 'The Quality Lab',
+  sound: 'Sound',
+  menu: 'Menu',
+  enter: 'Enter the lab',
+  explore: 'Explore project',
+  title: 'Kirtan Kayastha | QA & Django Developer',
+  descriptions: [
+    'Explore Kirtan Kayastha’s QA experience, testing skills and Django projects in Banepa, Nepal.',
+    profile.about,
+    'QA testing, Python, Django and database skills.',
+    'Community administration, user support and software testing experience.',
+    'Explore Sporty, Expense Tracker and Hospital Management System.',
+    'Leadership in Banepa community organizations.',
+    'B.Sc. CSIT at NIST College in Banepa, Nepal.',
+    profile.contact,
+  ],
+  bug: 'bug detected → fixed ✓',
+  view: 'View Projects',
+  download: 'Download Resume',
+  scroll: 'Scroll to enter',
+  lite: 'Lite Mode',
+  tracking: 'Enable hand tracking',
+  stop: 'Stop tracking',
+  waiting: 'Cancel setup',
+  privacy: 'Uses your camera. Video stays on this device. The tracking model downloads from Google.',
+  unavailable: 'Camera or model unavailable. Use your pointer instead.',
+  github: 'GitHub',
+  demo: 'Live Demo',
+  fields: ['Name', 'Email', 'Message'],
+  send: 'Open email draft',
+  success: 'Draft prepared. Send it in your email app, or use the address shown here.',
+  subject: 'Portfolio inquiry',
+  fragments: [
+    'assert response.ok',
+    'def test_login():',
+    'SELECT * FROM users',
+    'python manage.py test',
+    'HTTP 200 OK',
+    'git status',
+  ],
+}
+export const stats = [
+  { value: 40000, suffix: '+', label: 'Discord members managed' },
+  { value: 3, suffix: '', label: 'Major projects' },
+  { value: 2, suffix: '+', label: 'Years in community & tech support' },
+  { value: 4, suffix: 'th', label: 'Year of CSIT' },
+]
+export const skills = {
+  Languages: ['Python', 'C', 'C++', 'JavaScript', 'HTML'],
+  Backend: ['Python', 'Django'],
+  Frontend: ['JavaScript', 'HTML'],
+  Databases: ['MySQL', 'SQLite', 'PostgreSQL'],
+  Tools: ['Git', 'GitHub', 'VS Code'],
+  'QA Focus': [
+    'Manual Testing',
+    'Edge-Case Testing',
+    'Bug Reporting',
+    'Feature Validation',
+    'User-Flow Testing',
+    'Input Validation',
+    'Database Integrity Checks',
+  ],
+}
+export const jobs = [
+  {
+    title: 'Discord Administrator',
+    org: 'JayNepal',
+    date: '2022 – Present',
+    points: [
+      'Manage a 40,000+ member Discord community, enforcing guidelines and handling moderation',
+      'Assist users with technical issues and test new server features before public rollout',
+      'Report recurring bugs and platform issues to the development team',
+      'Work alongside developers to troubleshoot and resolve platform-related issues',
+    ],
+  },
+  {
+    title: 'Community Manager (Intern)',
+    org: 'Starboy Solutions',
+    date: 'Aug 2024 – Dec 2024',
+    points: [
+      'Managed social media handles and created content to maintain brand presence',
+      'Engaged with the audience, responded to queries, and compiled user feedback',
+      'Reported technical glitches and user complaints to the internal team',
+      'Assisted users with technical issues and tested new features before public rollout',
+    ],
+  },
+]
+export const projects = [
+  {
+    title: 'Sporty – Fantasy Sports Platform',
+    slug: 'sporty',
+    role: 'Team Project',
+    tech: ['Django', 'PostgreSQL', 'JavaScript'],
+    github: 'https://github.com/sam0690/Sporty/tree/Kirtan',
+    live: 'https://sportyyy.tech/',
+    points: [
+      'Collaborated with a team to build a multi-sport fantasy club platform',
+      'Contributed to backend logic and feature validation',
+      'Tested core user flows including team creation, player selection, and point calculation',
+    ],
+  },
+  {
+    title: 'Expense Tracker Web Application',
+    slug: 'expense-tracker',
+    role: 'Personal Project',
+    tech: ['Python', 'Django', 'SQLite'],
+    github: 'https://github.com/KirtanKayastha/expense-tracker',
+    live: 'https://sachitthapa.pythonanywhere.com/',
+    points: [
+      'Built a full-stack expense management system for tracking daily transactions',
+      'Implemented CRUD operations with input validation',
+      'Tested edge cases like negative amounts, empty fields, and date filters',
+    ],
+  },
+  {
+    title: 'Hospital Management System',
+    slug: 'hospital-management',
+    role: 'Academic Project',
+    tech: ['Python', 'PostgreSQL'],
+    github: 'https://github.com/KirtanKayastha/hospital-management-system',
+    live: 'https://hospital-management-system-ok7h.onrender.com/',
+    points: [
+      'Designed a database system for patient records, appointments, and billing',
+      'Validated database integrity and role-based access',
+      'Tested overlapping appointments and other edge cases',
+    ],
+  },
+]
+export const leadership = [
+  {
+    title: 'Vice President',
+    org: 'Banepa City Leo Club',
+    date: '2026/27',
+    text: 'Organized community service events and coordinated with club members and local organizations.',
+  },
+  {
+    title: 'Public Relations Officer',
+    org: 'NIST Health & Sports Club',
+    date: '2025/26',
+    text: 'Handled public relations, promoted club activities, and managed internal communications.',
+  },
+]
+export const education = [
+  ['B.Sc. CSIT', 'NIST College, Banepa', '2023 – Present, 4th Year'],
+  ['Higher Secondary (Science / +2)', 'Khwopa Higher Secondary School, Bhaktapur', 'Graduated 2022'],
+  ['SEE', 'Baylor International Academy, Banepa', 'Graduated 2020'],
+]
